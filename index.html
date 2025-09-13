@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Notes Share | Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar floating">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="logo" aria-hidden="true">🗒️</span>
+        <span>Notes Share</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="notes.html">Browse Notes</a>
+        <a href="upload.html" class="btn btn-primary btn-sm" id="uploadBtn">Upload Notes</a>
+        <a href="login.html" class="btn btn-ghost btn-sm auth-only" data-auth="out">Login</a>
+        <a href="register.html" class="btn btn-ghost btn-sm auth-only" data-auth="out">Register</a>
+        <div class="user-menu auth-only" data-auth="in">
+          <span id="navUserName">User</span>
+          <button class="btn btn-ghost btn-sm" id="logoutBtn" type="button">Logout</button>
+        </div>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="container grid-2">
+      <section class="hero-copy">
+        <h1>Share notes. <span class="gradient">Help others learn.</span></h1>
+        <p class="lead">A clean, simple way to upload, browse, and download study notes. No backend needed for this demo — everything runs in your browser.</p>
+        <div class="actions">
+          <a href="upload.html" class="btn btn-primary btn-lg">Upload Your Notes</a>
+          <a href="notes.html" class="btn btn-outline btn-lg">Browse Notes</a>
+        </div>
+        <ul class="badges">
+          <li>📱 Responsive</li>
+          <li>⚡ Fast</li>
+          <li>✨ Beautiful UI</li>
+        </ul>
+      </section>
+      <section class="hero-card">
+        <div class="card preview">
+          <div class="card-header">
+            <h3>Trending Notes</h3>
+          </div>
+          <div class="card-content" id="trendingList">
+            <!-- Filled by JS -->
+          </div>
+          <div class="card-footer">
+            <a class="btn btn-link" href="notes.html">See all →</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Notes Share • Built with HTML, CSS, and JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
